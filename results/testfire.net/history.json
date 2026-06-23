@@ -1,0 +1,21 @@
+{
+  "domain": "testfire.net",
+  "first_scan": "2026-06-23T10:05:12.967187",
+  "runs": [
+    {
+      "run_id": "2026-06-23_10-05-12_passive_pid18675",
+      "timestamp": "2026-06-23_10-05-12",
+      "timestamp_iso": "2026-06-23T10:05:12.967187",
+      "mode": "passive",
+      "elapsed_seconds": 22.27,
+      "severity": "NONE",
+      "score": 0,
+      "protection_level": "NONE",
+      "detection_score": 0,
+      "classification": "NONE",
+      "content_hash": "f51bad10d8a56a0c168409028f6bb865"
+    }
+  ],
+  "last_scan": "2026-06-23T10:05:12.967187",
+  "total_runs": 1
+}

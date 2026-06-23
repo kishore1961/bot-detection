@@ -1,0 +1,77 @@
+============================================================
+BOT MANAGEMENT ASSESSMENT SUMMARY
+============================================================
+
+URL:              http://testfire.net/
+Domain:           testfire.net
+Mode:             PASSIVE
+Timestamp:        2026-06-23T10:05:12.967187
+Duration:         22.27s
+Modules:          response_diff, js_behavior, cookies, fingerprint, events, network, challenge, tls
+
+------------------------------------------------------------
+SEVERITY
+------------------------------------------------------------
+Overall:          NONE (0/100)
+Protection:       NONE
+Bypass (est):     TRIVIAL
+Active Layers:    0/5
+Strongest:        None
+Weakest:          None
+
+------------------------------------------------------------
+DETECTION
+------------------------------------------------------------
+Score:            0/100
+Classification:   NONE
+
+Module Scores:
+  tls                  [░░░░░░░░░░░░░░░░░░░░] 0
+  response_diff        [░░░░░░░░░░░░░░░░░░░░] 0
+  js_behavior          [░░░░░░░░░░░░░░░░░░░░] 0
+  cookies              [░░░░░░░░░░░░░░░░░░░░] 0
+  fingerprint          [░░░░░░░░░░░░░░░░░░░░] 0
+  events               [░░░░░░░░░░░░░░░░░░░░] 0
+  network              [░░░░░░░░░░░░░░░░░░░░] 0
+  challenge            [░░░░░░░░░░░░░░░░░░░░] 0
+
+------------------------------------------------------------
+LAYER BREAKDOWN
+------------------------------------------------------------
+  Network                   NONE         0/100  (0/3 components)
+    □ Tls Fingerprinting           not detected
+    □ Response Discrimination      not detected
+    □ Rate Limiting                not detected
+
+  Browser Verification      NONE         0/100  (0/4 components)
+    □ Js Challenge                 not detected
+    □ Environment Checks           not detected
+    □ Captcha                      not detected
+    □ Proof Of Work                not detected
+
+  Fingerprinting            NONE         0/100  (0/7 components)
+    □ Canvas                       not detected
+    □ Webgl                        not detected
+    □ Audio                        not detected
+    □ Fonts                        not detected
+    □ Navigator Profiling          not detected
+    □ Screen Display               not detected
+    □ Timezone Locale              not detected
+
+  Behavioral Analysis       NONE         0/100  (0/6 components)
+    □ Mouse Tracking               not detected
+    □ Keyboard Tracking            not detected
+    □ Touch Tracking               not detected
+    □ Scroll Tracking              not detected
+    □ Visibility Tracking          not detected
+    □ Dom Monitoring               not detected
+
+  Data Collection           NONE         0/100  (0/6 components)
+    □ Collector Endpoints          not detected
+    □ Third Party Exfiltration     not detected
+    □ Websocket Monitoring         not detected
+    □ Js Cookie Tracking           not detected
+    □ Cookie Gating                not detected
+    □ Script Obfuscation           not detected
+
+============================================================

@@ -1,0 +1,332 @@
+{
+  "meta": {
+    "url": "http://testfire.net/",
+    "base_url": "http://testfire.net",
+    "elapsed_seconds": 22.27,
+    "modules_run": [
+      "response_diff",
+      "js_behavior",
+      "cookies",
+      "fingerprint",
+      "events",
+      "network",
+      "challenge",
+      "tls"
+    ],
+    "mode": "passive"
+  },
+  "severity": {
+    "summary": {
+      "overall_severity": "NONE",
+      "overall_score": 0,
+      "bypass_difficulty": "TRIVIAL",
+      "bypass_difficulty_description": "Simple HTTP client can bypass",
+      "bypass_tools": [
+        "curl",
+        "wget",
+        "Python requests"
+      ],
+      "protection_level": "NONE",
+      "active_layers": 0,
+      "total_layers": 5,
+      "weakest_layer": null,
+      "strongest_layer": null,
+      "weakest_layer_severity": "NONE",
+      "strongest_layer_severity": "NONE"
+    },
+    "layers": {
+      "network": {
+        "name": "Network",
+        "description": "Network-level protection (TLS, IP, rate limiting)",
+        "severity": "NONE",
+        "severity_value": 0,
+        "score": 0,
+        "components": {
+          "tls_fingerprinting": {
+            "detected": false,
+            "severity": "NONE",
+            "severity_value": 0,
+            "detail": "Not detected",
+            "evidence": {}
+          },
+          "response_discrimination": {
+            "detected": false,
+            "severity": "NONE",
+            "severity_value": 0,
+            "detail": "Not detected",
+            "evidence": {}
+          },
+          "rate_limiting": {
+            "detected": false,
+            "severity": "NONE",
+            "severity_value": 0,
+            "detail": "Not detected",
+            "evidence": {}
+          }
+        },
+        "active_components": 0,
+        "total_components": 3,
+        "combos_triggered": []
+      },
+      "browser_verification": {
+        "name": "Browser Verification",
+        "description": "Browser environment verification and challenges",
+        "severity": "NONE",
+        "severity_value": 0,
+        "score": 0,
+        "components": {
+          "js_challenge": {
+            "detected": false,
+            "severity": "NONE",
+            "severity_value": 0,
+            "detail": "Not detected",
+            "evidence": {}
+          },
+          "environment_checks": {
+            "detected": false,
+            "severity": "NONE",
+            "severity_value": 0,
+            "detail": "Not detected",
+            "evidence": {}
+          },
+          "captcha": {
+            "detected": false,
+            "severity": "NONE",
+            "severity_value": 0,
+            "detail": "Not detected",
+            "evidence": {}
+          },
+          "proof_of_work": {
+            "detected": false,
+            "severity": "NONE",
+            "severity_value": 0,
+            "detail": "Not detected",
+            "evidence": {}
+          }
+        },
+        "active_components": 0,
+        "total_components": 4,
+        "combos_triggered": []
+      },
+      "fingerprinting": {
+        "name": "Fingerprinting",
+        "description": "Device and browser fingerprint collection",
+        "severity": "NONE",
+        "severity_value": 0,
+        "score": 0,
+        "components": {
+          "canvas": {
+            "detected": false,
+            "severity": "NONE",
+            "severity_value": 0,
+            "detail": "Not detected",
+            "evidence": {}
+          },
+          "webgl": {
+            "detected": false,
+            "severity": "NONE",
+            "severity_value": 0,
+            "detail": "Not detected",
+            "evidence": {}
+          },
+          "audio": {
+            "detected": false,
+            "severity": "NONE",
+            "severity_value": 0,
+            "detail": "Not detected",
+            "evidence": {}
+          },
+          "fonts": {
+            "detected": false,
+            "severity": "NONE",
+            "severity_value": 0,
+            "detail": "Not detected",
+            "evidence": {}
+          },
+          "navigator_profiling": {
+            "detected": false,
+            "severity": "NONE",
+            "severity_value": 0,
+            "detail": "Not detected",
+            "evidence": {}
+          },
+          "screen_display": {
+            "detected": false,
+            "severity": "NONE",
+            "severity_value": 0,
+            "detail": "Not detected",
+            "evidence": {}
+          },
+          "timezone_locale": {
+            "detected": false,
+            "severity": "NONE",
+            "severity_value": 0,
+            "detail": "Not detected",
+            "evidence": {}
+          }
+        },
+        "active_components": 0,
+        "total_components": 7,
+        "combos_triggered": []
+      },
+      "behavioral_analysis": {
+        "name": "Behavioral Analysis",
+        "description": "User behavior monitoring and analysis",
+        "severity": "NONE",
+        "severity_value": 0,
+        "score": 0,
+        "components": {
+          "mouse_tracking": {
+            "detected": false,
+            "severity": "NONE",
+            "severity_value": 0,
+            "detail": "Not detected",
+            "evidence": {}
+          },
+          "keyboard_tracking": {
+            "detected": false,
+            "severity": "NONE",
+            "severity_value": 0,
+            "detail": "Not detected",
+            "evidence": {}
+          },
+          "touch_tracking": {
+            "detected": false,
+            "severity": "NONE",
+            "severity_value": 0,
+            "detail": "Not detected",
+            "evidence": {}
+          },
+          "scroll_tracking": {
+            "detected": false,
+            "severity": "NONE",
+            "severity_value": 0,
+            "detail": "Not detected",
+            "evidence": {}
+          },
+          "visibility_tracking": {
+            "detected": false,
+            "severity": "NONE",
+            "severity_value": 0,
+            "detail": "Not detected",
+            "evidence": {}
+          },
+          "dom_monitoring": {
+            "detected": false,
+            "severity": "NONE",
+            "severity_value": 0,
+            "detail": "Not detected",
+            "evidence": {}
+          }
+        },
+        "active_components": 0,
+        "total_components": 6,
+        "combos_triggered": []
+      },
+      "data_collection": {
+        "name": "Data Collection",
+        "description": "Data collection, transmission, and enforcement infrastructure",
+        "severity": "NONE",
+        "severity_value": 0,
+        "score": 0,
+        "components": {
+          "collector_endpoints": {
+            "detected": false,
+            "severity": "NONE",
+            "severity_value": 0,
+            "detail": "Not detected",
+            "evidence": {}
+          },
+          "third_party_exfiltration": {
+            "detected": false,
+            "severity": "NONE",
+            "severity_value": 0,
+            "detail": "Not detected",
+            "evidence": {}
+          },
+          "websocket_monitoring": {
+            "detected": false,
+            "severity": "NONE",
+            "severity_value": 0,
+            "detail": "Not detected",
+            "evidence": {}
+          },
+          "js_cookie_tracking": {
+            "detected": false,
+            "severity": "NONE",
+            "severity_value": 0,
+            "detail": "Not detected",
+            "evidence": {}
+          },
+          "cookie_gating": {
+            "detected": false,
+            "severity": "NONE",
+            "severity_value": 0,
+            "detail": "Not detected",
+            "evidence": {}
+          },
+          "script_obfuscation": {
+            "detected": false,
+            "severity": "NONE",
+            "severity_value": 0,
+            "detail": "Not detected",
+            "evidence": {}
+          }
+        },
+        "active_components": 0,
+        "total_components": 6,
+        "combos_triggered": []
+      }
+    },
+    "severity_matrix": {
+      "detection_depth": "NONE",
+      "detection_depth_detail": "0/5 layers active",
+      "sophistication": "NONE",
+      "sophistication_detail": "0 advanced technique(s)",
+      "response_effectiveness": "NONE",
+      "response_effectiveness_detail": "0 enforcement mechanism(s)"
+    },
+    "bypass_estimation": {
+      "difficulty": "TRIVIAL",
+      "difficulty_value": 0,
+      "description": "Simple HTTP client can bypass",
+      "tools_needed": [
+        "curl",
+        "wget",
+        "Python requests"
+      ],
+      "reasoning": [
+        "Basic protection can be bypassed with simple tools"
+      ]
+    }
+  },
+  "detection": {
+    "final_score": 0,
+    "classification": "NONE",
+    "module_scores": {
+      "tls": 0,
+      "response_diff": 0,
+      "js_behavior": 0,
+      "cookies": 0,
+      "fingerprint": 0,
+      "events": 0,
+      "network": 0,
+      "challenge": 0
+    },
+    "capabilities": {
+      "tls_fingerprinting": false,
+      "js_challenge": false,
+      "browser_fingerprinting": false,
+      "behavioral_monitoring": false,
+      "device_fingerprinting": false,
+      "data_collection": false,
+      "cookie_tracking": false,
+      "captcha": false,
+      "proof_of_work": false,
+      "dom_monitoring": false,
+      "bot_detection_code": false,
+      "script_obfuscation": false
+    },
+    "all_findings": []
+  }
+}

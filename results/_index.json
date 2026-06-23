@@ -1,0 +1,18 @@
+{
+  "sites": {
+    "testfire.net": {
+      "domain": "testfire.net",
+      "first_scan": "2026-06-23T10:05:12.967187",
+      "total_runs": 1,
+      "latest": {
+        "run_id": "2026-06-23_10-05-12_passive_pid18675",
+        "mode": "passive",
+        "severity": "NONE",
+        "score": 0,
+        "protection_level": "NONE"
+      },
+      "last_scan": "2026-06-23T10:05:12.967187"
+    }
+  },
+  "total_scans": 1
+}

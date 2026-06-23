@@ -1,0 +1,45 @@
+{
+  "run_id": "2026-06-23_10-05-12_passive_pid18675",
+  "domain": "testfire.net",
+  "url": "http://testfire.net/",
+  "mode": "passive",
+  "timestamp": "2026-06-23_10-05-12",
+  "timestamp_iso": "2026-06-23T10:05:12.967187",
+  "timestamp_unix": 1782189312,
+  "elapsed_seconds": 22.27,
+  "modules_run": [
+    "response_diff",
+    "js_behavior",
+    "cookies",
+    "fingerprint",
+    "events",
+    "network",
+    "challenge",
+    "tls"
+  ],
+  "severity_snapshot": {
+    "overall_severity": "NONE",
+    "overall_score": 0,
+    "protection_level": "NONE",
+    "bypass_difficulty_estimated": "TRIVIAL",
+    "active_layers": 0,
+    "total_layers": 5,
+    "strongest_layer": null,
+    "weakest_layer": null
+  },
+  "detection_snapshot": {
+    "final_score": 0,
+    "classification": "NONE",
+    "module_scores": {
+      "tls": 0,
+      "response_diff": 0,
+      "js_behavior": 0,
+      "cookies": 0,
+      "fingerprint": 0,
+      "events": 0,
+      "network": 0,
+      "challenge": 0
+    }
+  },
+  "content_hash": "f51bad10d8a56a0c168409028f6bb865"
+}
